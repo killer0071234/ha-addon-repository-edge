@@ -140,10 +140,10 @@ Code template was mainly from [hassio-repo][hassio-repo]
 [cybroedgetoolkit-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
 [cybroedgetoolkit-armv7-shield]: https://img.shields.io/badge/armv7-no-red.svg
 [cybroedgetoolkit-i386-shield]: https://img.shields.io/badge/i386-no-red.svg
-[addon-cybroscgiserver]: https://github.com/killer0071234/hassio-cybroscgiserver/tree/72c8959
-[addon-doc-cybroscgiserver]: https://github.com/killer0071234/hassio-cybroscgiserver/blob/72c8959/README.md
+[addon-cybroscgiserver]: https://github.com/killer0071234/hassio-cybroscgiserver/tree/59f6bcd
+[addon-doc-cybroscgiserver]: https://github.com/killer0071234/hassio-cybroscgiserver/blob/59f6bcd/README.md
 [cybroscgiserver-issue]: https://github.com/killer0071234/hassio-cybroscgiserver/issues
-[cybroscgiserver-version-shield]: https://img.shields.io/badge/version-72c8959-blue.svg
+[cybroscgiserver-version-shield]: https://img.shields.io/badge/version-59f6bcd-blue.svg
 [cybroscgiserver-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [cybroscgiserver-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [cybroscgiserver-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
