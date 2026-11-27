@@ -1,4 +1,23 @@
 # Changelog since v0.4.0
+- Merge pull request #41 from killer0071234/ci/pr-labels-concurrency
+
+Fix PR label check failing right after a PR is opened 
+- Read PR labels from the API instead of the event payload
+
+Concurrency alone doesn't help: the opened and labeled runs start in the
+same second and the wrong one can be cancelled. The action from the shared
+workflow checks the labels of the event payload, which are empty for the
+opened event. Check the current labels via the API after a short delay.
+
+Claude-Session: https://claude.ai/code/session_014aMqxthjudLEvneLvEuKx4 
+- Cancel outdated PR label checks
+
+Dependabot (and gh pr create --label) add labels right after opening a
+PR. The 'opened' run then fails with 'No labels defined' and can finish
+after the 'labeled' run, leaving a red Verify check. A per-PR concurrency
+group cancels the older run so the latest label state decides.
+
+Claude-Session: https://claude.ai/code/session_014aMqxthjudLEvneLvEuKx4 
 - Merge pull request #22 from killer0071234/dependabot/pip/cybroscgiserver/rootfs/usr/local/bin/scgi_server/watchdog-6.0.0
 
 Bump watchdog from 4.0.0 to 6.0.0 in /cybroscgiserver/rootfs/usr/local/bin/scgi_server 
