@@ -33,7 +33,7 @@ If you are more interested in stable releases of our apps:
 
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-59f6bcd-blue.svg
-[release]: https://github.com/killer0071234/hassio-cybroscgiserver/tree/59f6bcd
+[release-shield]: https://img.shields.io/badge/version-59e61d7-blue.svg
+[release]: https://github.com/killer0071234/hassio-cybroscgiserver/tree/59e61d7
 [addon-repo-install]: https://github.com/killer0071234/ha-addon-repository#installation
 [cybrotech]: https://cybrotech.com/

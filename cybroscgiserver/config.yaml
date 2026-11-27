@@ -1,4 +1,4 @@
-version: 59f6bcd
+version: 59e61d7
 slug: cybroscgiserver
 name: CybroScgiServer
 description: SCGI server to communicate to PLCs from Cybrotech / Robotina
